@@ -1,0 +1,20 @@
+# Local environments and generated caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.DS_Store
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+logs/
+ncert_pdfs/
+class8_science.jsonl
+faiss_index/
+models/
+_lora_tmp/
+evaluation.csv
